@@ -1,0 +1,31 @@
+body {
+  display: flex;
+  background-color: #dfc28a;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.header {
+  width: 330px;
+  padding: 20px;
+  border: 20px;
+  border-color: rgb(0, 0, 0);
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
